@@ -41,10 +41,10 @@ python quick_test.py
 ```
 
 This will check:
-- ✅ All data files exist
-- ✅ Required packages are installed
-- ✅ Basic functionality works
-- ✅ Memory usage statistics
+- All data files exist
+- Required packages are installed
+- Basic functionality works
+- Memory usage statistics
 
 ### Step 3: Basic Usage
 
